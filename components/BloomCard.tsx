@@ -72,22 +72,9 @@ const BloomCard: React.FC = () => {
                 <div className="border-b border-stone-200/30 pb-8 mb-8">
                   <h2 className="text-[#fcf7ef] font-editorial text-3xl italic leading-tight [text-shadow:0_2px_10px_rgba(0,0,0,0.35)]">Festive Wreath Making</h2>
                   <p className="mt-3 text-[#efe5d8] text-lg leading-relaxed [text-shadow:0_2px_10px_rgba(0,0,0,0.35)]">
-                    Join me for some festive making and good company, and create a beautiful wreath to take home. Babies are welcome at both workshops, or come along on your own if you have childcare.
+                    Join me for some festive making and good company, and create a beautiful wreath to take home. Babies are welcome, or come along on your own if you have childcare.
                   </p>
                   <div className="mt-5 space-y-5">
-                    <div>
-                      <a
-                        href="https://www.foxandkitcafe.com/event-details/festive-wreath-making-workshop-1"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center border border-[#b79091]/80 bg-[#754d50] px-5 py-2.5 font-editorial text-xl italic text-[#f7f4ec] transition hover:bg-[#633e42]"
-                      >
-                        Fox &amp; Kit · 29 November
-                      </a>
-                      <p className="mt-2 text-[#efe5d8] text-base leading-relaxed">
-                        Sunday, 3–5pm · The Den, 5–8 Holly Court, Midsomer Norton, Radstock BA3 2DB.
-                      </p>
-                    </div>
                     <div>
                       <a
                         href="https://www.tickettailor.com/events/bloombaby/2521883"
