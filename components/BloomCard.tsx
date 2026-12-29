@@ -33,7 +33,7 @@ const BloomCard: React.FC = () => {
               </div>
               
               <div className="relative w-full max-w-md self-start">
-                <h2 className="mb-2 text-sm font-normal tracking-wider text-[#efe5d8] [text-shadow:0_1px_5px_rgba(0,0,0,0.5)] xl:absolute xl:bottom-full xl:left-0">What’s in Season</h2>
+                <h2 className="mb-4 border-b border-stone-200/30 pb-3 text-lg font-normal tracking-wider text-[#efe5d8] [text-shadow:0_1px_5px_rgba(0,0,0,0.5)]">What’s in Season</h2>
                 <div className="border-b border-stone-200/30 pb-8 mb-8">
                   <p className="text-[#fcf7ef] font-editorial text-3xl italic leading-tight [text-shadow:0_2px_10px_rgba(0,0,0,0.35)]">Wild Winter Walks</p>
                   <p className="mt-3 text-[#efe5d8] text-lg leading-relaxed [text-shadow:0_2px_10px_rgba(0,0,0,0.35)]">
