@@ -34,22 +34,6 @@ const BloomCard: React.FC = () => {
               
               <div className="w-full max-w-md self-start">
                 <div className="border-b border-stone-200/30 pb-8 mb-8">
-                  <h2 className="text-[#fcf7ef] font-editorial text-3xl italic leading-tight [text-shadow:0_2px_10px_rgba(0,0,0,0.35)]">Cosy Winter Craftiness</h2>
-                  <p className="mt-3 text-[#efe5d8] text-lg leading-relaxed [text-shadow:0_2px_10px_rgba(0,0,0,0.35)]">
-                    Four cosy weeks of festive, garden-inspired making with your baby alongside you. Enjoy creativity, company and handmade gifts to keep or give — no crafting experience needed.
-                  </p>
-                  <div className="mt-5">
-                    <a
-                      href="https://buytickets.at/bloombaby/2535115"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center border border-[#b79091]/80 bg-[#754d50] px-5 py-2.5 font-editorial text-xl italic text-[#f7f4ec] transition hover:bg-[#633e42]"
-                    >
-                      Reserve your space
-                    </a>
-                  </div>
-                </div>
-                <div className="border-b border-stone-200/30 pb-8 mb-8">
                   <p className="text-[#fcf7ef] font-editorial text-3xl italic leading-tight [text-shadow:0_2px_10px_rgba(0,0,0,0.35)]">Wild Winter Walks</p>
                   <p className="mt-3 text-[#efe5d8] text-lg leading-relaxed [text-shadow:0_2px_10px_rgba(0,0,0,0.35)]">
                     A chance to wrap up warm, pop the babies in backpacks or slings, and head out for a bracing walk together.
