@@ -23,7 +23,7 @@ const BloomCard: React.FC = () => {
                 <p className="font-editorial italic text-2xl md:text-3xl text-[#f1e8db] font-light leading-snug [text-shadow:0_2px_10px_rgba(0,0,0,0.35)]">
                   A restorative space for mums and babies to grow together in the heart of nature.
                 </p>
-                <p>Bloom & Baby is a nurturing community for mums and their babies.</p>
+                <p>Bloom & Baby is a nurturing gardening group for mums and their babies, bringing women together each week through simple, seasonal gardening activities, fresh air and conversation.</p>
                 <p>
                   Designed for early motherhood, when babies are small enough to rest, be carried, or explore close by.
                 </p>
